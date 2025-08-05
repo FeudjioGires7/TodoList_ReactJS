@@ -94,7 +94,7 @@ const TodoListItem = () => {
             <button className='bg-yellow-700 rounded-r-lg w-1/3 cursor-pointer' onClick={runningTasks}>Running</button>
         </div>
 
-        <ul className="flex flex-col gap-5 bg-gray-50 p-2">
+        <ul className="flex flex-col gap-5 rounded-lg bg-gray-50 p-2">
             {fileteredTodos.map((todo) => {
                 return <li key={todo.id} className="flex items-center border border-black rounded-lg p-2 my-2 justify-between">
                             <input type="checkbox" checked={todo.checked} name={todo.title} id={todo.id.toString()} />
